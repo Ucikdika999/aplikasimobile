@@ -4,32 +4,32 @@ class AppColors {
   AppColors._();
 
   // ============================================================================
-  // 1. LIGHT MODE TOKENS (Sesuai Web NexedAI - Ultra-Clean Minimalist SaaS)
+  // 1. LIGHT MODE TOKENS (Sesuai Web NexedAI - Minimal Black & White Bento)
   // ============================================================================
   static const Color lightBackground = Color(0xFFFAFAFA);
   static const Color lightSurface = Color(0xFFFFFFFF);
-  static const Color lightBorder = Color(0xFFE2E8F0);
-  static const Color lightBorderSubtle = Color(0xFFF1F5F9);
-  static const Color lightTextPrimary = Color(0xFF0F172A);
-  static const Color lightTextSecondary = Color(0xFF475569);
-  static const Color lightTextMuted = Color(0xFF94A3B8);
-  static const Color lightPillBg = Color(0xFFF1F5F9);
-  static const Color lightButtonPrimary = Color(0xFF0F172A); // Tombol hitam solid
+  static const Color lightBorder = Color(0xFFE5E5E5);
+  static const Color lightBorderSubtle = Color(0xFFF4F4F6);
+  static const Color lightTextPrimary = Color(0xFF000000);
+  static const Color lightTextSecondary = Color(0xFF525252);
+  static const Color lightTextMuted = Color(0xFF737373);
+  static const Color lightPillBg = Color(0xFFF4F4F6);
+  static const Color lightButtonPrimary = Color(0xFF000000); // Tombol hitam solid
   static const Color lightButtonText = Color(0xFFFFFFFF);
 
   // ============================================================================
-  // 2. DARK MODE TOKENS (Elegan & Modern Minimalist)
+  // 2. DARK MODE TOKENS (Selaras dengan Web NexedAI Dark Mode)
   // ============================================================================
-  static const Color darkBackground = Color(0xFF090D16);
-  static const Color darkSurface = Color(0xFF111827);
-  static const Color darkBorder = Color(0xFF1F2937);
-  static const Color darkBorderSubtle = Color(0xFF374151);
-  static const Color darkTextPrimary = Color(0xFFF8FAFC);
-  static const Color darkTextSecondary = Color(0xFFCBD5E1);
-  static const Color darkTextMuted = Color(0xFF64748B);
-  static const Color darkPillBg = Color(0xFF1E293B);
-  static const Color darkButtonPrimary = Color(0xFFF8FAFC);
-  static const Color darkButtonText = Color(0xFF0F172A);
+  static const Color darkBackground = Color(0xFF09090B);
+  static const Color darkSurface = Color(0xFF111113);
+  static const Color darkBorder = Color(0xFF27272A);
+  static const Color darkBorderSubtle = Color(0xFF18181B);
+  static const Color darkTextPrimary = Color(0xFFFFFFFF);
+  static const Color darkTextSecondary = Color(0xFFA3A3A3);
+  static const Color darkTextMuted = Color(0xFF737373);
+  static const Color darkPillBg = Color(0xFF18181B);
+  static const Color darkButtonPrimary = Color(0xFFFFFFFF);
+  static const Color darkButtonText = Color(0xFF000000);
 
   // ============================================================================
   // 3. UNIVERSAL ACCENTS (Halus, tidak norak)
