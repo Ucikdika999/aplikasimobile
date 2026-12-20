@@ -1,6 +1,10 @@
 import 'package:dio/dio.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import '../constants/app_constants.dart';
+
+/// Backward-compatible Riverpod provider pointing to [NexedApiClient.dio].
+final apiClientProvider = Provider<Dio>((ref) => NexedApiClient.dio);
 
 class NexedApiClient {
   NexedApiClient._();
