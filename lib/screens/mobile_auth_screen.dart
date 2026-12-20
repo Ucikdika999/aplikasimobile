@@ -70,12 +70,6 @@ class _MobileAuthScreenState extends State<MobileAuthScreen> {
     }
   }
 
-  void _fillDemoCredentials() {
-    _emailController.text = 'mahasiswa@nexed.ai';
-    _passwordController.text = 'password123';
-    setState(() => _errorText = null);
-  }
-
   @override
   Widget build(BuildContext context) {
     final isDark = AppColors.isDark(context);
@@ -266,21 +260,6 @@ class _MobileAuthScreenState extends State<MobileAuthScreen> {
                                 : Text(_isRegister ? 'Daftar & Masuk' : 'Masuk Sekarang'),
                           ),
                         ),
-                        const SizedBox(height: 12),
-
-                        if (!_isRegister)
-                          OutlinedButton.icon(
-                            onPressed: _fillDemoCredentials,
-                            style: OutlinedButton.styleFrom(
-                              shape: const StadiumBorder(),
-                              padding: const EdgeInsets.symmetric(vertical: 12),
-                            ),
-                            icon: const Icon(Icons.bolt_rounded, size: 16),
-                            label: const Text(
-                              'Isi Akun Demo Mahasiswa',
-                              style: TextStyle(fontSize: 12),
-                            ),
-                          ),
                       ],
                     ),
                   ),
